@@ -1,0 +1,3 @@
+The robot is first
+The robot moves every day
+The robot can help humans
